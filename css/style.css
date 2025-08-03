@@ -1,0 +1,173 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.menubar{
+    display: flex;
+    justify-content: space-between;
+    background-color: #1A2A80;
+    align-items: center;
+}
+.menubar ul li a:hover{
+    color: blueviolet;
+}
+.menubar a{
+    margin-left: 10px;
+}
+.menubar ul{
+    display: flex;
+}
+.menubar ul li{
+    padding: 10px 30px;
+    list-style: none;
+}
+.menubar ul li a{
+    text-decoration: none;
+    font-size: 24px;
+    color: white;
+}
+
+/*-----style for About section-----*/
+
+.about{
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+    justify-content: center;
+}
+.about-image{
+    width: 48%;
+}
+.about-content{
+    width: 48%;
+}
+.about-image img{
+    display: block;
+    margin: auto;
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    border: 2px solid #1A2A80;
+}
+.about-content h2{
+    text-decoration: underline;
+}
+.btn-primary{
+    padding: 10px 30px;
+    background-color: #1A2A80;
+    color: white;
+    border: 2px solid #1A2A80;
+    border-radius: 10px;
+}
+.btn-primary:hover{
+    background-color: transparent;
+    color: #1A2A80;
+}
+
+/*-----style for service section-----*/
+
+.service-sec h2,.portfolio-sec h2,.contact-sec h2{
+    text-align: center;
+    text-decoration: underline;
+    padding-top: 20px;
+}
+.services{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+.service{
+    width: 32%;
+    background-color: rgb(219, 219, 219);
+    padding: 30px 2px;
+    border-radius: 20px;
+}
+.service img{
+    width: 70%;
+    height: 300px;
+    display: block;
+    margin: auto;
+    border-radius: 15px;
+}
+.service>h3,p,button{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+/*-----style for portfolio section-----*/
+.portfolio{
+    text-align: center;
+}
+.portfolio a img{
+    width: 31%;
+    height: 350px;
+    margin: 10px;
+    border-radius: 15px;
+    border: 5px solid transparent;
+}
+.portfolio a img:hover{
+    border: 5px solid #1A2A80;
+}
+
+/*-----style for contact section-----*/
+
+.contact{
+    display: flex;
+    padding-bottom: 50px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.contact-left{
+    width: 48%;
+}
+.contact-right{
+    width: 48%;
+}
+.contact-right button{
+    margin-left: 0;
+}
+.contact-left p{
+    font-size: 20px;
+}
+.contact-left p i{
+    margin-right: 10px;
+}
+.fa-rayhan{
+    color: #1A2A80;
+}
+.mb-3{
+    margin-bottom: 20px;
+}
+.form-control{
+    width: 80%;
+    border: 2px solid #1A2A80;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/*-----style for Footer section-----*/
+
+footer{
+    background-color: #1A2A80;
+    color: white;
+    display: flex;
+    padding: 10px 50px;
+}
+.quick-links{
+    width: 32%;
+}
+.quick-links a{
+    text-decoration: none;
+    font-size: 24px;
+    color: white;
+}
+.socail-links{
+    width: 32%;
+}
+.socail-links a{
+    color: white;
+    font-size: 24px;
+}
+.download a img{
+    width: 40%;
+}
